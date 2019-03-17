@@ -6,17 +6,11 @@ Welcome to the NinjaTrader8_UnitTests wiki!
 
 NinjaTrader (https://ninjatrader.com/Build) is an excellent platform for coding algorithmic strategies.
 
-However, frustratingly, NinjaScript cannot be coded according to Test Driven Development methodologies. 
+However, frustratingly, NinjaScript cannot be coded according to Test Driven Development methodologies; it cannot be used with standard unit testing frameworks. To unit test NinjaScript with say MSTest, knowledge of how to instantiate a Strategy or Indicator object is required for mocking of certain objects. This information is hidden in the NinjaTrader proprietary codebase, and so is unavailable to the public.
 
-To unit test NinjaScript with say MSTest, knowledge of how to instantiate a Strategy or Indicator object is required.
+This repository is an attempt to experiment with a possible approach to "unit testing" NinjaScript. The "unit testing" is achieved by running the NinjaScript code under development regularly on a chart (with at least one bar), so that the OnBarUpdate method can be used to call the test code. Please see the code and ping me if it is not obvious what I am trying to do...
 
-This information is hidden in the NinjaTrader proprietary codebase, and is unavailable to the public.
-
-This repository is an attempt to experiment with an approach to "unit testing" NinjaScript.
-
-The idea herein is to run the NinjaScript code regularly on a chart (with just one bar!) while under development, so that the OnBarUpdate method can be used to call the test code. Please see the attached and ping me if it is not obvious what I am trying to do...
-
-At present, the approach can handle testing certain code patterns, but not others. For example, it cannot yet handle testing code that uses say objects like indicators that should be mocked. 
+At present, the approach can handle testing certain code patterns, but not others. For example, it cannot handle testing code that uses say objects like indicators that should be mocked. 
 
 Anyone have any ideas how to deal with this? All contributions welcome!
 
