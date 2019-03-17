@@ -1,7 +1,8 @@
 Welcome to the NinjaTrader8_UnitTests wiki!
 
 # NinjaTrader8_UnitTests
-## Experiment to devise a means to unit test NinjaScript (https://ninjatrader.com/support/helpGuides/nt8/en-us/ninjascript.htm)
+## Experiment to devise a means to unit test NinjaScript
+(NinjaScript, please see https://ninjatrader.com/support/helpGuides/nt8/en-us/ninjascript.htm)
 
 NinjaTrader (https://ninjatrader.com/Build) is an excellent platform for coding algorithmic strategies.
 
